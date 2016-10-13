@@ -77,8 +77,8 @@ public class PersonValidatorTests_NewApproach
     }
 }
 ```
-
 As you can see provided code will test two things:
 - number of properties that are being checked by FluentValidator rules
 - rules configuration.
+
 Please note that order of rules definition is also verified by test.
