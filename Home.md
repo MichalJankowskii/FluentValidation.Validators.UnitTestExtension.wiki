@@ -68,7 +68,7 @@ public class PersonValidatorTests_NewApproach
     [Fact]
     public void Given_When_PersonValidatorConstructing_Then_RulesForHeightAreConfiguredCorrectly()
     {
-        // Check rules for height
+        // Assert
         personValidator.ShouldHaveRules(x => x.HeightInCentimeters,
             BaseVerifiersSetComposer.Build()
                 .AddPropertyValidatorVerifier<GreaterThanValidator>(0)
