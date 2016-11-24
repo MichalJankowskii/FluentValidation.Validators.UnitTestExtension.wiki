@@ -49,8 +49,6 @@ public class PersonValidatorTests_NewApproach
                 .AddPropertyValidatorVerifier<NotEmptyValidator>()
                 .AddPropertyValidatorVerifier<LengthValidator>(0, 20)
                 .Create());
- 
- 
     }
  
     [Fact]
