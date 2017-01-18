@@ -1,6 +1,7 @@
 Welcome to the *FluentValidation.Validators.UnitTestExtension* wiki!
 
-This is an initial help page. It will be updated in the future. I believe that current content will help you to use this library.
+I believe that current content will help you to use this library.
+
 Below you can find example of simple class:
 ```csharp
 public class Person
