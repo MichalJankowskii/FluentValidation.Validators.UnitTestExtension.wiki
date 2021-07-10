@@ -46,9 +46,9 @@ public class PersonValidatorTests_NewApproach
     // Assert
     personValidator.ShouldHaveRules(x => x.FirstName,
       BaseVerifiersSetComposer.Build()
-        .AddPropertyValidatorVerifier<NotNullValidator>()
-        .AddPropertyValidatorVerifier<NotEmptyValidator>()
-        .AddPropertyValidatorVerifier<LengthValidator>(0, 20)
+        .AddPropertyValidatorVerifier<NotNullValidator<Person, string>>()
+        .AddPropertyValidatorVerifier<NotEmptyValidator<Person, string>>()
+        .AddPropertyValidatorVerifier<LengthValidator<Person>>(0, 20)
         .Create());
   }
  
@@ -70,8 +70,8 @@ public class PersonValidatorTests_NewApproach
     // Assert
     personValidator.ShouldHaveRules(x => x.HeightInCentimeters,
       BaseVerifiersSetComposer.Build()
-        .AddPropertyValidatorVerifier<GreaterThanValidator>(0)
-        .AddPropertyValidatorVerifier<LessThanOrEqualValidator>(250)
+        .AddPropertyValidatorVerifier<GreaterThanValidator<Person, int>, Person, int>(0)
+        .AddPropertyValidatorVerifier<LessThanOrEqualValidator<Person, int>, Person, int>(250)
         .Create());
   }
 }
